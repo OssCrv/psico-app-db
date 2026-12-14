@@ -1,3 +1,49 @@
+# psico-app-db — Relational Database Schema & SQL Scripts
+
+MySQL relational database schema and SQL initialization scripts for the **[psico-app](https://github.com/OssCrv/psico-app)** clinic and therapist reservation platform.
+
+## Overview
+
+This repository stores the database structure and SQL scripts required to support appointment scheduling, user management, and Role-Based Access Control (`ADMIN`, `TERAPEUTA`, `PACIENTE`, `USUARIO`) for the Spring Boot backend.
+
+## Tech Stack
+
+- **Database Engine:** MySQL
+- **Query Language:** SQL (DDL / DML scripts)
+
+## Related Repositories
+
+- **Backend REST API (Java / Spring Boot):** [psico-app](https://github.com/OssCrv/psico-app)
+- **Frontend Application (TypeScript):** [psico-app-front](https://github.com/OssCrv/psico-app-front)
+
+## Usage (Local Setup)
+
+1. **Clone the repository:**
+
+```bash
+git clone [https://github.com/OssCrv/psico-app-db.git](https://github.com/OssCrv/psico-app-db.git)
+cd psico-app-db
+```
+
+2. **Create and initialize the database in MySQL:**
+Run the included `.sql` schema/seed scripts in your local MySQL instance (via MySQL Workbench or CLI):
+
+```bash
+mysql -u <username> -p < <schema_script>.sql
+```
+
+3. **Connect with the backend:**
+Ensure the database name, host, and credentials match your `application.properties` configuration in [psico-app](https://github.com/OssCrv/psico-app).
+
+## Author
+
+**Ossman Carvajal** — [LinkedIn](https://linkedin.com/in/carvajalossman) · `carvajalossman@gmail.com`
+
+
+## Español
+
+
+
 # Base de datos de Psico App
 
 Este repositorio contiene la definición del esquema y los datos de arranque de la base de datos utilizada por el proyecto [psico-app](https://github.com/OssCrv/psico-app), que actúa como **backend** para la plataforma de acompañamiento psicológico. El **front-end** correspondiente se encuentra en [psico-app-front](https://github.com/OssCrv/psico-app-front). Aquí encontrarás el script `db.v1.sql`, responsable de crear el esquema `psico_app`, poblarlo con información de referencia y ofrecer consultas de verificación.
